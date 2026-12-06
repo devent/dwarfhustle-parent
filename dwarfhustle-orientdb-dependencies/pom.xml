@@ -39,7 +39,7 @@
     	<globalpom.custom.home>https://project.anrisoftware.com/projects/dwarfhustle-parent</globalpom.custom.home>
         <license.custom.license.template>src/main/resources/AGPL-3.txt</license.custom.license.template>
     	<!-- Versions -->
-        <dwarfhustle.custom.orientdb.version>3.2.24</dwarfhustle.custom.orientdb.version>
+        <dwarfhustle.custom.orientdb.version>3.2.58</dwarfhustle.custom.orientdb.version>
     </properties>
 
     <dependencyManagement>
