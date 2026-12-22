@@ -26,7 +26,7 @@
     <parent>
         <groupId>com.anrisoftware.globalpom</groupId>
         <artifactId>globalpom-groovy-gmavenplus</artifactId>
-        <version>4.9.0</version>
+        <version>5.0.0</version>
     </parent>
 
     <groupId>com.anrisoftware.dwarfhustle</groupId>
@@ -38,6 +38,7 @@
     <inceptionYear>2022</inceptionYear>
 
     <modules>
+    	<module>dwarfhustle-javafx-dependencies</module>
         <module>dwarfhustle-jme3-dependencies</module>
         <module>dwarfhustle-orientdb-dependencies</module>
     </modules>
