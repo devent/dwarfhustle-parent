@@ -71,6 +71,11 @@
 				<artifactId>javafx-fxml</artifactId>
 				<version>${jmejfx.custom.javafx.version}</version>
 			</dependency>
+			<dependency>
+			    <groupId>org.openjfx</groupId>
+			    <artifactId>javafx-swing</artifactId>
+				<version>${jmejfx.custom.javafx.version}</version>
+			</dependency>
         </dependencies>
     </dependencyManagement>
 

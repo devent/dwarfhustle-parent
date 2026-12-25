@@ -101,11 +101,6 @@
                 <artifactId>Minie</artifactId>
                 <version>${dwarfhustle.custom.minie.version}</version>
             </dependency>
-            <dependency>
-                <groupId>com.anrisoftware.jmejfx</groupId>
-                <artifactId>jme-jfx</artifactId>
-                <version>1.26.0.2-3.10.0-stable-r1</version>
-            </dependency>
         </dependencies>
     </dependencyManagement>
 
