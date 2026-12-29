@@ -111,6 +111,11 @@
                 <version>${globalpom.custom.anrisoftware.version}</version>
             </dependency>
             <dependency>
+                <groupId>com.google.auto.service</groupId>
+                <artifactId>auto-service-annotations</artifactId>
+                <version>${globalpom.custom.auto-service.version}</version>
+            </dependency>
+            <dependency>
                 <groupId>edu.isi</groupId>
                 <artifactId>powerloom</artifactId>
                 <version>4.0.10-1</version>
